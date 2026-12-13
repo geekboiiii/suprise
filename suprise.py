@@ -3,9 +3,10 @@ import os
 from PIL import Image
 
 loop_image = "/home/geekboi/Pictures/test/loop.jpg"
+almost_free = "/home/geekboi/Pictures/test/Pointing Toward the Sky Serpent.png"
 freedom_image = "/home/geekboi/Pictures/test/freedom.jpg"
 
-fake_loop_break = ["im gay", "ur da king daddy", "im a bitch", "i love suckin dihh, i am a good little kitten"]
+fake_loop_break = ["im gay", "ur da king daddy", "im a bitch", "i love suckin dihh", "i am a good little kitten"]
 
 loop_breaker = "".join(random.choices("0123456789", k=5))
 
@@ -17,24 +18,35 @@ insult = [
     "stupid fuck",
     "haram meat",
     "boot licker",
-    "pocket pussy"
-    "bitch"
-    "hoe"
+    "pocket pussy",
+    "bitch",
+    "hoe",
 ]
+
+age = 16
+unc = 23
 
 random_insult = random.choice(insult)
 
-age = 16
-unc = 24
-
 print("\n im a bit tsundere so chill on me ok 🥺")
-print(f"\n remember {loop_breaker}")
+print(f"\n {loop_breaker}")
 name = input("\n heyyy whats your name? ")
-print("\n oohh, nice name i like it🤩")
 
-continent = input("\n in which continent is your country? ")
+print()
+print()
+print(" ----------------------------------------")
+print(" |          PROJECT SUPRISE             |")
+print(" |               V1.0                   |")
+print(f"             WELCOME {name}              ")
+print(" ----------------------------------------")
+print()
+print()
+
+print(f"{name} mhh i like that name, its moanable...")
 
 while True:
+    continent = input("\n in which continent is your country? ")
+
     if continent == "afrika":
         print("stop lying..👀")
         break
@@ -74,60 +86,68 @@ else:
     print("\n i asked for ur age, silly🤪")
 
 
-t_or_d = input(f"\n {name} we are going to play truth or dare now ok? ")
+t_or_d = input(f"\n {name} we are going to play truth or dare now ok? ").strip().lower()
+
+while t_or_d not in ("ok", "yes"):
+    print("\n you were supposed to say ok or yes 😔")
+    t_or_d = input("Say ok or yes: ").strip().lower()
+
+print("\nok i will start")
+print("\n lets start out chill so you pick truth ok? 😊")
 
 while True:
-    if t_or_d == "ok" or "yes" or "Yes" or "Ok":
-        print("\nok i will start")
-   
-    elif t_or_d != "ok" or "yes" or "Yes" or "Ok":
-        print("\n you were supposed to say ok or yes 😔")
-        continue
 
-    #else:    
-        #print("\n you were supposed to say ok or yes 😔")
-        #continue
-
-        print("\n lets start out chill so you pick truth ok? 😊")
-
-   
-        
         truth_or_dare = input("truth or dare? ").strip().lower()
-    while True:
 
         if truth_or_dare == "truth":
             random_fake_breaker = random.choice(fake_loop_break)
             dick_or_not = input("\nDo you have a dick? ")
 
-            if dick_or_not == "yes" or loop_breaker:
-                print(f"\n ur dick is propably small u fucking {age} year old {continent} boii, you {random_insult} 🤣")
-                continue
-            elif dick_or_not == "no":
-                print(f"\n u {random_insult} kys😠")
-                print(f"remember the password you {random_insult}")
+            if dick_or_not == "yes":
+                print(f"\n ur dick is propably small u fucking {age} year old {continent}n boii, you {random_insult} 🤣")
                 continue
 
-            elif dick_or_not == random_fake_breaker:
-                print(f"\n u {random_insult} u thought u was gonna escape the loop, kys 🤣")
+            
+            elif dick_or_not == "no":
+                print("\n ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓")
+                print(f"\n u {random_insult} your now inside a loop, which you wont escape.. 🤣")
                 Image.open(loop_image).show()
-                print(f"\n you will never escape this loop u {random_insult}, unless... ")
-                print(f"\n unless you type {fake_loop_break} the loop wont break")
-                fake_loop_break_try = input("type it in here to escape the loop")
-                if fake_loop_break_try == fake_loop_break :
+                print(f"\n {name} you will never escape this loop u {random_insult}, unless... ")
+                print(f"\n unless you type »{random_fake_breaker}« the loop wont break")
+                fake_loop_break_try = input("type it in here to escape the loop: ")
+                
+                if fake_loop_break_try == random_fake_breaker :
                     Image.open(loop_image).show()
+                    print("\n ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓")
                     print("you pawn you will never escape 🤣")
-                    print("unless you know the password?")
-                    password = input("Enter password to break the loop")
+
+                    random_fake_breaker = random.choice(fake_loop_break)
+                    print("\nok jokes aside if u type it in this time you will be free")
+                    print(f"\ntype »{random_fake_breaker}« and you will finally be free")
+                    fake_loop_break_try = input("\ntype it in here to escape the loop: ")
+                    print("\n ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓")
+                    Image.open(almost_free).show()
+                    print("\n eren was never free, btw")
+
+                    print("\nyou also will never be free unless you know the password")
+                    password = input("Enter password to break the loop: ")
                     if password == loop_breaker:
                         print(f"you did it you {random_insult}")
+                        print("\n what you answere now will detirmine what happens next, answere carefully")
+                        free = input("do you think you are free now? ")
                         Image.open(freedom_image).show()
-                        print("eren was never free, btw")
+                        print("hmm ok")
+                        free = input("\n u sure ur free? ")
+                        print(f"\n ok, one last time you will see this and i hope this image shows up in your sweet dreams {random_insult}")
+                        print("\n ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓")
+                        print(f"you will forever be a slave to smth you {random_insult}")
+                        Image.open(loop_image).show()
                         break
-                    elif password != loop_breaker:
+                    elif password not in loop_breaker:
                         print("memory of a fucking fish")
                     continue
                 else:
-                    print("no")
+                    print("ig u want to be in this loop forever u slave")
                     continue
             else:
                 print(f"\n its a yes or no question u {random_insult} 😠")
