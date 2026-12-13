@@ -22,7 +22,7 @@ jobs:
         run: pip install pyinstaller Pillow
 
       - name: Build EXE
-        run: pyinstaller --onefile --add-data "surprise.jpg;." suprise.py
+        run: pyinstaller --onefile --add-data "loop.jpg;." --add-data "freedom.jpg;." suprise.py
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
