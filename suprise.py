@@ -19,6 +19,7 @@ insult = [
     "boot licker",
     "pocket pussy"
     "bitch"
+    "hoe"
 ]
 
 random_insult = random.choice(insult)
@@ -27,7 +28,7 @@ age = 16
 unc = 24
 
 print("\n im a bit tsundere so chill on me ok 🥺")
-print(f"\n the password  is {loop_breaker} btw")
+print(f"\n remember {loop_breaker}")
 name = input("\n heyyy whats your name? ")
 print("\n oohh, nice name i like it🤩")
 
@@ -47,7 +48,7 @@ while True:
         break
 
     elif continent == "asia":
-        print("mhhh ok, i love sushi btw and i watch anime btw 👀")
+        print("mhhh ok, i love sushi and watch anime btw 👀")
         break
     
     elif continent == "europe":
@@ -79,22 +80,27 @@ while True:
     if t_or_d == "ok" or "yes" or "Yes" or "Ok":
         print("\nok i will start")
    
-    else:    
+    elif t_or_d != "ok" or "yes" or "Yes" or "Ok":
         print("\n you were supposed to say ok or yes 😔")
         continue
 
+    #else:    
+        #print("\n you were supposed to say ok or yes 😔")
+        #continue
+
         print("\n lets start out chill so you pick truth ok? 😊")
 
-    while True:
+   
         
         truth_or_dare = input("truth or dare? ").strip().lower()
+    while True:
 
         if truth_or_dare == "truth":
             random_fake_breaker = random.choice(fake_loop_break)
             dick_or_not = input("\nDo you have a dick? ")
 
             if dick_or_not == "yes" or loop_breaker:
-                print(f"\n ur dick is propably small u fucking {age} year old {continent}, {random_insult} 🤣")
+                print(f"\n ur dick is propably small u fucking {age} year old {continent} boii, you {random_insult} 🤣")
                 continue
             elif dick_or_not == "no":
                 print(f"\n u {random_insult} kys😠")
