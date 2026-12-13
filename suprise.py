@@ -130,6 +130,4 @@ while True:
         elif truth_or_dare == "dare":
             print("\n you are supposed to pick truth remember..🥺")
             continue
-
-
-    
+ 
